@@ -1,4 +1,6 @@
-# 🐍 Python OOP: Operator Overloading (Less Than `<`)
+# 4. Python OOP: Operator Overloading (Less Than `<`)
+## NAME: S.YOGAVARSHINI
+## REF NO: 26017818
 
 ## 🎯 AIM
 
@@ -25,7 +27,19 @@ To write a Python program that demonstrates **operator overloading** by overload
 ---
 
 ## 💻 Program
+```
+class Marks(object):
+    def __init__(self, x):
+        self.x = x
+    def __lt__(self, other):
+        return self.x < other.x
+obj1 = Marks(20)
+obj2 = Marks(10)
 
+print("ob2 is less than ob1" if obj2 < obj1 else "ob1 is less than ob2")
+```
 ## Output
+<img width="632" height="362" alt="image" src="https://github.com/user-attachments/assets/8837b173-8513-49e8-8e09-a0b5a59a7e2d" />
 
 ## Result
+Successfully wrote a Python program that demonstrates operator overloading by overloading the less than (<) operator using a custom class.
